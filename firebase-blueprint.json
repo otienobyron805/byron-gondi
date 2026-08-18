@@ -1,0 +1,209 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Represents a staff member, teacher, or admin.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "fullName": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string" },
+        "username": { "type": "string" },
+        "password": { "type": "string" },
+        "designation": { "type": "string" },
+        "staffNo": { "type": "string" },
+        "phone": { "type": "string" },
+        "profileImage": { "type": "string" },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "fullName", "role"]
+    },
+    "Learner": {
+      "title": "Learner",
+      "description": "Represents a student.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "admNo": { "type": "string" },
+        "fullName": { "type": "string" },
+        "grade": { "type": "string" },
+        "stream": { "type": "string" },
+        "gender": { "type": "string" },
+        "dob": { "type": "string" },
+        "guardianName": { "type": "string" },
+        "guardianPhone": { "type": "string" },
+        "address": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "admNo", "fullName", "grade"]
+    },
+    "Subject": {
+      "title": "Subject",
+      "description": "Represents a school subject.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "code": { "type": "string" },
+        "grades": { "type": "array", "items": { "type": "string" } },
+        "streams": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "Activity": {
+      "title": "Activity",
+      "description": "Log of system activities.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "type": "string" },
+        "message": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "user": { "type": "string" }
+      }
+    },
+    "Exam": {
+      "title": "Exam",
+      "description": "Represents an examination.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "term": { "type": "string" },
+        "year": { "type": "string" },
+        "date": { "type": "string" },
+        "grade": { "type": "string" }
+      }
+    },
+    "ExamMark": {
+      "title": "Exam Mark",
+      "description": "Represents a learner's mark in an exam.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "examId": { "type": "string" },
+        "learnerId": { "type": "string" },
+        "subjectId": { "type": "string" },
+        "score": { "type": "number" },
+        "grade": { "type": "string" },
+        "comments": { "type": "string" }
+      }
+    },
+    "GenericTable": {
+      "title": "Generic Table",
+      "description": "Generic storage for various school data.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "data": { "type": "object" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      }
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Staff and user accounts."
+    },
+    "/learners/{learnerId}": {
+      "schema": "Learner",
+      "description": "Student records."
+    },
+    "/subjects/{subjectId}": {
+      "schema": "Subject",
+      "description": "School subjects."
+    },
+    "/activities/{activityId}": {
+      "schema": "Activity",
+      "description": "System activity logs."
+    },
+    "/exams/{examId}": {
+      "schema": "Exam",
+      "description": "Examination records."
+    },
+    "/exam_marks/{markId}": {
+      "schema": "ExamMark",
+      "description": "Marks obtained by students."
+    },
+    "/school_profile/{id}": {
+      "schema": "GenericTable",
+      "description": "School profile settings."
+    },
+    "/grading_rules/{id}": {
+      "schema": "GenericTable",
+      "description": "Grading rules."
+    },
+    "/holidays/{id}": {
+      "schema": "GenericTable",
+      "description": "School holidays."
+    },
+    "/terms/{id}": {
+      "schema": "GenericTable",
+      "description": "School terms."
+    },
+    "/attendance_sheets/{id}": {
+      "schema": "GenericTable",
+      "description": "Attendance records."
+    },
+    "/messages/{id}": {
+      "schema": "GenericTable",
+      "description": "Communications."
+    },
+    "/staff_attendance_sheets/{id}": {
+      "schema": "GenericTable",
+      "description": "Staff attendance records."
+    },
+    "/schemes_of_work/{id}": {
+      "schema": "GenericTable",
+      "description": "Academic schemes."
+    },
+    "/subject_enrollments/{id}": {
+      "schema": "GenericTable",
+      "description": "Enrollment of students in subjects."
+    },
+    "/subject_assignments/{id}": {
+      "schema": "GenericTable",
+      "description": "Teacher subject assignments."
+    },
+    "/class_teacher_assignments/{id}": {
+      "schema": "GenericTable",
+      "description": "Class teacher assignments."
+    },
+    "/subject_papers/{id}": {
+      "schema": "GenericTable",
+      "description": "Subject papers."
+    },
+    "/fee_payments/{id}": {
+      "schema": "GenericTable",
+      "description": "Fee payment records."
+    },
+    "/fee_structures/{id}": {
+      "schema": "GenericTable",
+      "description": "Fee structure definitions."
+    },
+    "/streams/{id}": {
+      "schema": "GenericTable",
+      "description": "Class streams."
+    },
+    "/teachers_on_duty/{id}": {
+      "schema": "GenericTable",
+      "description": "Duty rosters."
+    },
+    "/transport_routes/{id}": {
+      "schema": "GenericTable",
+      "description": "Transport routes."
+    },
+    "/gate_logs/{id}": {
+      "schema": "GenericTable",
+      "description": "Entry/Exit logs."
+    },
+    "/audit_trail/{id}": {
+      "schema": "GenericTable",
+      "description": "Detailed audit logs."
+    }
+  }
+}

@@ -1,0 +1,1377 @@
+{
+  "learners": [],
+  "grades": [],
+  "subjects": [],
+  "users": [
+    {
+      "id": "u1",
+      "username": "otienobyron805@gmail.com",
+      "fullName": "Byron Gondi",
+      "role": "Super Admin",
+      "created": "2026-08-05",
+      "status": "Active",
+      "password": null,
+      "staffNo": null,
+      "nationalId": null,
+      "phone": null,
+      "email": null,
+      "empDate": null,
+      "designatedRole": null,
+      "department": null,
+      "systemRole": null,
+      "adminOverride": false,
+      "permissions": [],
+      "createdAt": "2026-08-08T06:21:24.405Z"
+    },
+    {
+      "id": "u_p_1786019170114",
+      "username": "0745979371",
+      "fullName": "Parent of JOY CLARE",
+      "role": "Parent",
+      "created": "2026-08-06",
+      "status": "Active",
+      "password": "1681",
+      "staffNo": null,
+      "nationalId": null,
+      "phone": "0745979371",
+      "email": null,
+      "empDate": null,
+      "designatedRole": null,
+      "department": null,
+      "systemRole": null,
+      "adminOverride": false,
+      "permissions": [
+        "perm_own_marks"
+      ],
+      "createdAt": "2026-08-08T06:21:24.405Z"
+    },
+    {
+      "id": "u_p_1786015883467",
+      "username": "0717736494",
+      "fullName": "Parent of ESTHER KARIMI",
+      "role": "Parent",
+      "created": "2026-08-06",
+      "status": "Active",
+      "password": "1528",
+      "staffNo": null,
+      "nationalId": null,
+      "phone": "0717736494",
+      "email": null,
+      "empDate": null,
+      "designatedRole": null,
+      "department": null,
+      "systemRole": null,
+      "adminOverride": false,
+      "permissions": [
+        "perm_own_marks"
+      ],
+      "createdAt": "2026-08-08T06:21:24.405Z"
+    }
+  ],
+  "attendance_sheets": [],
+  "grading_rules": [
+    {
+      "id": "rule_178609813493392",
+      "code": "NEW",
+      "min": 0,
+      "max": 40,
+      "points": 1,
+      "category": "custom",
+      "createdAt": "2026-08-07T10:22:14.265Z"
+    }
+  ],
+  "school_profile": {
+    "code": "",
+    "name": "ST AUGUSTINE CATHOLIC SCHOOL",
+    "ward": "",
+    "email": "",
+    "level": "",
+    "motto": "",
+    "pobox": "",
+    "county": "",
+    "values": "",
+    "vision": "",
+    "logoUrl": "",
+    "mission": "",
+    "socials": "",
+    "village": "",
+    "website": "",
+    "bankName": "",
+    "landArea": "",
+    "location": "",
+    "officeTel": "",
+    "ownership": "",
+    "regNumber": "",
+    "subCounty": "",
+    "termDates": "",
+    "postalCode": "",
+    "bankAccount": "",
+    "currentTerm": "Term 3 2026",
+    "mobileAdmin": "",
+    "termEndDate": "",
+    "mobileBursar": "",
+    "term1EndDate": "",
+    "term1Summary": "",
+    "term2EndDate": "",
+    "term2Summary": "",
+    "term3EndDate": "",
+    "term3Summary": "",
+    "principalName": "",
+    "termStartDate": "",
+    "genderCategory": "",
+    "term1StartDate": "",
+    "term2StartDate": "",
+    "term3StartDate": "",
+    "appointmentDate": "",
+    "mobilePrincipal": "",
+    "academicCalendar": "",
+    "accommodationType": ""
+  },
+  "subject_enrollments": {},
+  "messages": [
+    {
+      "id": "gate_in_l_1784557557328627_1784837463021",
+      "senderId": "system_gate",
+      "receiverId": "parent_l_1784557557328627",
+      "learnerId": "l_1784557557328627",
+      "text": "✅ ST AUGUSTINE SCHOOL ALERT: Joy Clare (Adm: 1681) has ARRIVED safely at school. Time: 23:11. — Admin",
+      "senderRole": "Teacher",
+      "timestamp": "2026-07-23T20:11:03.021Z",
+      "read": false
+    },
+    {
+      "id": "gate_out_l_1784557557328627_1784774712856",
+      "senderId": "system_gate",
+      "receiverId": "parent_l_1784557557328627",
+      "learnerId": "l_1784557557328627",
+      "text": "🔴 ST AUGUSTINE SCHOOL ALERT: Joy Clare (Adm: 1681) has DEPARTED school. Time: 05:45. — Admin",
+      "senderRole": "Teacher",
+      "timestamp": "2026-07-23T02:56:13.871Z",
+      "read": true
+    },
+    {
+      "id": "gate_in_l_1784557557328627_1784774703623",
+      "senderId": "system_gate",
+      "receiverId": "parent_l_1784557557328627",
+      "learnerId": "l_1784557557328627",
+      "text": "✅ ST AUGUSTINE SCHOOL ALERT: Joy Clare (Adm: 1681) has ARRIVED safely at school. Time: 05:45. — Admin",
+      "senderRole": "Teacher",
+      "timestamp": "2026-07-23T02:56:13.871Z",
+      "read": true
+    }
+  ],
+  "staff_attendance_sheets": [
+    {
+      "id": "2026-07-19",
+      "date": "2026-07-19",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "17:30",
+          "checkOutTime": "17:30"
+        }
+      },
+      "lastUpdatedBy": "Administrator",
+      "lastUpdatedAt": "2026-07-19T14:30:47.240Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08",
+          "checkOutTime": "16:46"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T13:46:58.984Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08",
+          "checkOutTime": "16:46"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T13:46:58.984Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50_51",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50_51_52",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50_51_52_53",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50_51_52_53_54",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50_51_52_53_54_55",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    },
+    {
+      "id": "2026-07-25_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50_51_52_53_54_55_56",
+      "date": "2026-07-25",
+      "records": {
+        "u1": {
+          "status": "Present",
+          "userId": "u1",
+          "checkInTime": "05:08"
+        }
+      },
+      "lastUpdatedBy": "Byron Gondi",
+      "lastUpdatedAt": "2026-07-25T02:08:50.733Z",
+      "createdAt": "2026-08-07T05:01:22.310Z"
+    }
+  ],
+  "fee_payments": [],
+  "exams": [
+    {
+      "id": "e101",
+      "examName": "Term 1 Mid-Term 2026",
+      "academicYear": "2026",
+      "term": "Term 1"
+    }
+  ],
+  "activity_logs": [
+    {
+      "id": "l63us45",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:33.869Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:33.870Z"
+    },
+    {
+      "id": "3s50flo",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:33.523Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:33.523Z"
+    },
+    {
+      "id": "leveme4",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:31.375Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:31.375Z"
+    },
+    {
+      "id": "6kgvtc6",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:31.072Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:31.072Z"
+    },
+    {
+      "id": "q5xgx0o",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:28.973Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:28.973Z"
+    },
+    {
+      "id": "upgoear",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:26.274Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:26.274Z"
+    },
+    {
+      "id": "ri6mb2l",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:25.959Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:25.959Z"
+    },
+    {
+      "id": "xw77lf8",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:24.089Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:24.089Z"
+    },
+    {
+      "id": "jckiul0",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:23.775Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:23.775Z"
+    },
+    {
+      "id": "4cj4hl3",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:21.339Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:21.339Z"
+    },
+    {
+      "id": "7zpu357",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:19.373Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:19.373Z"
+    },
+    {
+      "id": "rmy3ihi",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:16.337Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:16.337Z"
+    },
+    {
+      "id": "xd0va0w",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:16.024Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:16.024Z"
+    },
+    {
+      "id": "z464xkh",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:13.872Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:13.872Z"
+    },
+    {
+      "id": "udcxfw0",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:13.566Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:13.566Z"
+    },
+    {
+      "id": "w0eniin",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:11.306Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:11.306Z"
+    },
+    {
+      "id": "ksqxcz8",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:10.993Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:10.993Z"
+    },
+    {
+      "id": "go2il9u",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:09.030Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:09.031Z"
+    },
+    {
+      "id": "79gecay",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:06.394Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:06.394Z"
+    },
+    {
+      "id": "zsord1z",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:03.845Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:03.845Z"
+    },
+    {
+      "id": "37p92bv",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:03.526Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:03.526Z"
+    },
+    {
+      "id": "41xxxb4",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:01.383Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:01.383Z"
+    },
+    {
+      "id": "tjjbaak",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:27:01.078Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:27:01.078Z"
+    },
+    {
+      "id": "hv60wew",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:59.091Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:59.091Z"
+    },
+    {
+      "id": "vr8kv47",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:56.341Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:56.341Z"
+    },
+    {
+      "id": "am7yrwu",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:56.043Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:56.043Z"
+    },
+    {
+      "id": "m37ugjj",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:53.922Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:53.922Z"
+    },
+    {
+      "id": "zq0rhyy",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:53.610Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:53.611Z"
+    },
+    {
+      "id": "jc1huvg",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:51.358Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:51.358Z"
+    },
+    {
+      "id": "4e3js57",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:51.041Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:51.041Z"
+    },
+    {
+      "id": "qihrqa8",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:49.271Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:49.271Z"
+    },
+    {
+      "id": "1ipww69",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:46.307Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:46.307Z"
+    },
+    {
+      "id": "163kh77",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:46.005Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:46.005Z"
+    },
+    {
+      "id": "gzzouwl",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:43.837Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:43.837Z"
+    },
+    {
+      "id": "74xqtjx",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:43.526Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:43.526Z"
+    },
+    {
+      "id": "871dyqs",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:41.300Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:41.300Z"
+    },
+    {
+      "id": "dtmskop",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:40.995Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:40.995Z"
+    },
+    {
+      "id": "ftjgr9a",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:39.125Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:39.125Z"
+    },
+    {
+      "id": "gjmd5kr",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:36.392Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:36.392Z"
+    },
+    {
+      "id": "lqyxy9h",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:36.082Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:36.082Z"
+    },
+    {
+      "id": "10s2qos",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:33.837Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:33.837Z"
+    },
+    {
+      "id": "jiduo3o",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:33.516Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:33.516Z"
+    },
+    {
+      "id": "xrbtefz",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:31.375Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:31.375Z"
+    },
+    {
+      "id": "a6n83w7",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:31.076Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:31.076Z"
+    },
+    {
+      "id": "l4jlylu",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:29.000Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:29.000Z"
+    },
+    {
+      "id": "vrggjf4",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:26.334Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:26.334Z"
+    },
+    {
+      "id": "xwi22d4",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:26.171Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:26.171Z"
+    },
+    {
+      "id": "l5tqa3b",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:23.864Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:23.864Z"
+    },
+    {
+      "id": "leewdj4",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:23.545Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:23.545Z"
+    },
+    {
+      "id": "i1677ps",
+      "type": "general_change",
+      "message": "Updated Teachers On Duty navigation item with upcoming weekly duty notification badge",
+      "timestamp": "2026-08-08T09:26:21.355Z",
+      "user": "Byron Gondi",
+      "updatedAt": "2026-08-08T09:26:21.355Z"
+    }
+  ]
+}

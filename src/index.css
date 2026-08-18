@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* =========================================================
+   DARK MODE SYSTEM STYLES
+   ========================================================= */
+
+html.dark {
+  color-scheme: dark;
+  background-color: #090d16;
+  color: #f1f5f9;
+}
+
+html.dark body {
+  background-color: #090d16;
+  color: #f1f5f9;
+}
+
+/* Smooth theme transition */
+html {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Responsive Button & Tap Feedback */
+.btn:active, button:active, .nav-item:active {
+  transform: scale(0.96);
+  filter: brightness(0.95);
+  transition: transform 0.1s ease, filter 0.1s ease;
+}
+
+/* Instant responsive tap/click for delete buttons — NO DELAY anywhere */
+.delete-btn, .trash-btn, [class*="trash"], [aria-label*="Delete"], [title*="Delete"] {
+  cursor: pointer;
+  transition: all 0.1s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.delete-btn:active, .trash-btn:active, [class*="trash"]:active {
+  transform: scale(0.92);
+}
+
+/* Universal Empty State Messages */
+.empty-state {
+  padding: 48px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+.empty-state i, .empty-state svg {
+  margin: 0 auto 12px auto;
+  opacity: 0.6;
+}
+
+html.dark .bg-white {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+}
+
+html.dark .bg-slate-50,
+html.dark .bg-slate-50\/60,
+html.dark .bg-slate-50\/30 {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+html.dark .bg-slate-100 {
+  background-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-slate-200\/90 {
+  border-color: #334155 !important;
+}
+
+html.dark .text-slate-900,
+html.dark .text-slate-800,
+html.dark .text-slate-700 {
+  color: #f8fafc !important;
+}
+
+html.dark .text-slate-600,
+html.dark .text-slate-500 {
+  color: #cbd5e1 !important;
+}
+
+html.dark .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+  border-color: #475569 !important;
+}
+
+html.dark input::placeholder {
+  color: #64748b !important;
+}
+
+html.dark main {
+  background-color: #090d16 !important;
+}
+
+html.dark header {
+  background-color: #0f172a !important;
+  border-color: #1e293b !important;
+}
+
+html.dark aside,
+html.dark .sidebar {
+  background-color: #090d16 !important;
+  border-color: #1e293b !important;
+}
+
+
+/* =========================================================
+   DEDICATED A4 PRINT STYLESHEET FOR ACADEMIC REPORT DECKS
+   ========================================================= */
+
+@page {
+  size: A4 landscape;
+  margin: 4mm;
+}
+
+@page landscape {
+  size: A4 landscape;
+  margin: 4mm;
+}
+
+@media print {
+  /* 1️⃣ HIDE EVERYTHING EXCEPT THE REPORT MODAL */
+  body, body * {
+    visibility: hidden !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .printable-report-modal, .printable-report-modal * {
+    visibility: visible !important;
+  }
+  .printable-report-modal {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    height: auto !important;
+    min-height: 0 !important;
+    page-break-after: auto !important;
+    orphans: 4 !important;
+    overflow: visible !important;
+    zoom: 95%;
+  }
+  
+  .printable-report-modal section, .printable-report-modal .report-section {
+    page-break-before: avoid !important;
+  }
+  
+  .printable-report-modal tr, .printable-report-modal .learner-row {
+    page-break-inside: avoid !important;
+  }
+
+  .printable-report-modal table {
+    width: 100% !important;
+    max-width: 100% !important;
+    border-spacing: 0 !important;
+    table-layout: auto !important;
+    margin-bottom: 12px !important;
+  }
+  
+  .printable-report-modal th, 
+  .printable-report-modal td {
+    padding: 2px 3px !important;
+    font-size: 7pt !important;
+  }
+
+  /* Specific column widths for summary columns to prevent right-edge column clipping */
+  .printable-report-modal th.summary-col,
+  .printable-report-modal td.summary-col,
+  .printable-report-modal .col-total,
+  .printable-report-modal .col-score,
+  .printable-report-modal .col-mean,
+  .printable-report-modal .col-grade,
+  .printable-report-modal .col-position {
+    width: 10% !important;
+    max-width: 10% !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+  }
+  
+  /* 2️⃣ REMOVE WIDTH LIMITS — FILL FULL PAGE */
+  .report-modal, .report-card, table, .max-w-5xl, .max-w-4xl, .max-w-6xl, .printable-area {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+    background: white !important;
+    border: none !important;
+  }
+
+  /* 3️⃣ LARGE TEXT WATERMARK FOR OFFICIAL PRINT DOCUMENTS */
+  body::after {
+    content: 'ST AUGUSTINE CATHOLIC SCHOOL';
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 7vw;
+    font-weight: 900;
+    color: #475569;
+    opacity: 0.10;
+    z-index: -1;
+    pointer-events: none;
+    letter-spacing: 4px;
+    text-align: center;
+    line-height: 1.2;
+    width: 100%;
+  }
+
+  /* 4️⃣ PREVENT CUTTING TEXT IN HALF & TABLE STYLING */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    page-break-inside: auto !important;
+  }
+  th {
+    background-color: #1e40af !important;
+    color: white !important;
+  }
+  tr, td {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+  td.candidate-name, th.candidate-name, td:nth-child(3) {
+    white-space: nowrap !important;
+    text-align: left !important;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+    max-width: 150px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* 5️⃣ REMOVE EXTRA BLANK PAGES */
+  html, body {
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+}
+
